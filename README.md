@@ -30,6 +30,12 @@ Keduanya bisa berjalan terpisah, atau dihubungkan: perintah Discord dapat dipang
 
 ---
 
+## 📸 Preview
+
+![Control room ZENITH](docs/preview-zenith.png)
+
+<sub>Preview UI (mockup desain, bukan tangkapan layar aplikasi berjalan).</sub>
+
 ## Fitur
 
 ### 🎮 GMAROKEZ — WhatsApp Bot
